@@ -10,7 +10,7 @@ You've set goals before. By February they were in a notes app you'd stopped open
 
 It's for anyone with something they want to change this year. That could be your business, your health, your money, your family or a mix of them.
 
-It opens in the Claude, Gemini or ChatGPT you already use. Want a content calendar or a savings tracker as well? Ask your AI to add one. It's yours, so change whatever you like.
+It opens in Claude, and a free account is all you need. Want a content calendar or a savings tracker as well? Ask Claude to add one. It's yours, so change whatever you like.
 
 [Set it up](#set-it-up) &nbsp;|&nbsp; [Change it](#change-it-by-asking) &nbsp;|&nbsp; [What's inside](#whats-inside) &nbsp;|&nbsp; [How to use it](#how-to-use-it) &nbsp;|&nbsp; [Questions](#questions) &nbsp;|&nbsp; [Help](#need-a-hand)
 
@@ -20,39 +20,44 @@ It opens in the Claude, Gemini or ChatGPT you already use. Want a content calend
 
 ## Set it up
 
-**1. Copy this message:**
+**Works with Claude for now, free or paid.** I'm working on other AIs.
+
+You need a [Claude](https://claude.ai) account and a computer. It takes about three minutes.
+
+<p align="center"><img src="images/three-steps.png" alt="1. Copy the message. 2. Paste it into a new chat in Claude. 3. Click Create my dashboard." width="100%"></p>
+
+1. Copy this message. The copy button is in its top right corner.
 
 ```
 Set up my 2027 dashboard from this link: https://github.com/fredz-ai/2027-dashboard
 
-Read SETUP.md first and follow the steps for the app you are.
+Read SETUP.md first and follow its steps.
 ```
 
-**2. Paste it into your AI.** It asks you a few questions, then opens your dashboard.
+2. Go to [claude.ai](https://claude.ai) and sign in.
+3. Click **New**, top left.
+4. Paste the message in and send it.
+5. Wait for your dashboard to open. It has an example in it, so you can see how it looks when it's full.
+6. Click **Create my dashboard** and answer the questions. You can skip any of them.
 
-**3. Start using it.** Your first job is waiting at the top.
+**To open it again:** go back to the same chat, or click **Your library** on the left and pick **My 2027 dashboard**.
 
-### Which AI should I use?
+**Where it saves:** your Claude account. The line at the bottom of the dashboard tells you.
 
-| | What happens | Where it saves |
-|---|---|---|
-| **Claude, paid plan** | Opens as an artifact | Your Claude account |
-| **Claude, free plan** | Opens as an artifact | The browser you're using |
-| **Gemini, free or paid** | Opens in Canvas. Use a computer: press **Add files**, then **Import code**, add the link, then send the message | Your Gemini app |
-| **ChatGPT, paid plan** | Opens as a private Site | Your Site |
-| **ChatGPT, free plan** | It can't run this. Use Gemini, or open the file yourself | |
-
-These apps change often, so the buttons may have moved.
-
-### No AI? Open it yourself
-
-1. [Download everything](https://github.com/fredz-ai/2027-dashboard/archive/refs/heads/main.zip) and unzip it.
-2. Double-click `index.html`. It opens in your browser.
-3. Press **Create my dashboard**.
-
-It saves in that browser, so always open the same file in the same browser.
+You don't need Claude Code or any coding tools.
 
 <p align="center"><img src="images/set-up.png" alt="Setting your goals, one question at a time" width="85%"></p>
+
+### No Claude?
+
+Open it in your browser instead. You need a computer for this too.
+
+1. [Download everything](https://github.com/fredz-ai/2027-dashboard/archive/refs/heads/main.zip).
+2. Double-click the download to unzip it. On Windows, right-click it and choose **Extract All**.
+3. Double-click `index.html`. It opens in your browser.
+4. Click **Create my dashboard**.
+
+**Where it saves:** that browser, so always open the same file in the same one.
 
 ## Change it by asking
 
@@ -122,19 +127,19 @@ There's a full guide inside. Press **How to use it** in the menu, and each topic
 ## Questions
 
 <details><summary><b>Is it really free?</b></summary><br>
-Yes. You may need a paid plan with your AI for some features, but there's nothing to pay here.
+Yes, and it works with a free Claude account. Free accounts have a limit on how much you can ask Claude, so a big change might have to wait a while. Using your dashboard doesn't count towards it.
 </details>
 
 <details><summary><b>Can you see what I type?</b></summary><br>
-No. It saves in your own AI account or your own browser, and nothing is sent to me. The only thing the page loads from the internet is its two fonts, from Google. If you use it inside an AI app, that company's own privacy rules apply.
+No. It saves in your own Claude account or your own browser, and nothing is sent to me. The only thing the page loads from the internet is its two fonts, from Google. If you use it in Claude, Anthropic's privacy rules apply. They make Claude.
 </details>
 
 <details><summary><b>Is it safe to open?</b></summary><br>
-It's one web page and there's nothing to install. The code isn't hidden or scrambled, so you, or your AI, can read all of it before you open it. Only download it from this page.
+It's one web page and there's nothing to install. The code isn't hidden or scrambled, so you, or Claude, can read all of it before you open it. Only download it from this page.
 </details>
 
 <details><summary><b>Will I lose everything if something goes wrong?</b></summary><br>
-Go to <b>Settings</b> and press <b>Save a copy</b> now and then. If anything happens, press <b>Load a copy</b>. That's also how you move to another browser, computer or AI.
+Go to <b>Settings</b> and press <b>Save a copy</b> now and then. If anything happens, press <b>Load a copy</b>. That's also how you move to another browser or computer.
 </details>
 
 <details><summary><b>Do the reminders pop up by themselves?</b></summary><br>
@@ -145,15 +150,23 @@ Your calendar does the reminding. Send each reminder to your calendar once and i
 No. It works out your targets from the day you start.
 </details>
 
-<details><summary><b>My AI couldn't open the link. What now?</b></summary><br>
+<details><summary><b>Can I use ChatGPT or Gemini?</b></summary><br>
+Not yet. It only works properly in Claude for now, and I'm working on others. You can still <a href="#no-claude">open it in your browser</a> without any AI.
+</details>
+
+<details><summary><b>Does it work on my phone?</b></summary><br>
+Set it up on a computer. I haven't tested it in the Claude phone app yet.
+</details>
+
+<details><summary><b>Claude couldn't open the link. What now?</b></summary><br>
 <a href="https://github.com/fredz-ai/2027-dashboard/archive/refs/heads/main.zip">Download everything</a>, then attach <code>index.html</code> and <code>SETUP.md</code> to your message.
 </details>
 
 ## Need a hand?
 
-Ask your AI first. Paste in what went wrong and it can usually fix it.
+Ask Claude first. Paste in what went wrong and it can usually fix it.
 
-Still stuck? Email [support@fredz.ai](mailto:support@fredz.ai) with the AI you're using, what you pressed and a screenshot. Cover up anything private first. It's just me, so give me a few days.
+Still stuck? Email [support@fredz.ai](mailto:support@fredz.ai) with what you pressed and a screenshot. Cover up anything private first. It's just me, so give me a few days.
 
 ## Using and sharing it
 
@@ -161,14 +174,10 @@ Use it for yourself or your business, and change it however you like. Please don
 
 ## Ready to start?
 
-Copy this, paste it into your AI, and answer a few questions:
-
-```
-Set up my 2027 dashboard from this link: https://github.com/fredz-ai/2027-dashboard
-
-Read SETUP.md first and follow the steps for the app you are.
-```
+[**Copy the message and set it up**](#set-it-up). It takes about three minutes.
 
 ---
 
 <p align="center">Made by <a href="https://fredz.ai"><b>Fredz.AI</b></a></p>
+
+<p align="center"><sub>Claude is made by Anthropic. This dashboard isn't made or approved by them.</sub></p>
