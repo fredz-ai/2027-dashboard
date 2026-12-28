@@ -151,11 +151,11 @@ No. It works out your targets from the day you start.
 </details>
 
 <details><summary><b>Can I use ChatGPT or Gemini?</b></summary><br>
-Not yet. It only works properly in Claude for now, and I'm working on others. You can still <a href="#no-claude">open it in your browser</a> without any AI.
+Not yet. It's made for Claude, and I'm working on others. You can still <a href="#no-claude">open it in your browser</a> without any AI.
 </details>
 
 <details><summary><b>Does it work on my phone?</b></summary><br>
-Set it up on a computer. I haven't tested it in the Claude phone app yet.
+It's made for a computer. Phones are next on my list.
 </details>
 
 <details><summary><b>Claude couldn't open the link. What now?</b></summary><br>
