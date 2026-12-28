@@ -10,6 +10,7 @@ These steps are for the AI, not the person using it. The finished dashboard is `
    - Press **Create my dashboard**, at the top. It takes about two minutes, and they can skip any question.
    - Where it saves, and how to find it again.
    - For reminders, open **Reminders** in the menu and send each one to their own calendar, which does the reminding.
+   - On a Mac or Windows computer, they can turn it into an app with its own icon: open it in the Claude desktop app, click the menu next to its name and choose **Install as app**.
    - They can ask you to change anything. Give three examples, and say they're only examples.
 
 ### Only if they ask you to fill it in for them
@@ -32,7 +33,8 @@ Put their answers in the block with the id `starter`, and set `ready` to `true`.
 When they ask for a change later, follow the notes at the top of `index.html`. Never lose what they've already saved.
 
 ## Claude
-- Publish `index.html` as an artifact, with the `db` capability turned on so it saves in their account, and `downloads` turned on so the calendar files and backups work. Use `goal` as its icon. This works on free and paid plans.
+- Publish `index.html` as an artifact, with the `db` capability turned on so it saves in their account, `downloads` turned on so the calendar files and backups work, and `desktop` turned on so the installed app gets its own icon. Use `goal` as its icon. This works on free and paid plans.
+- If `desktop` isn't available, leave it out. Everything else still works.
 - If `db` isn't available, publish it without. It then saves in the browser they're using. Say that clearly.
 - When they ask for a change later, update the same artifact. Don't make a new one, because what they've saved stays with the old one.
 

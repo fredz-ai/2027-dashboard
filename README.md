@@ -12,7 +12,7 @@ It's for anyone with something they want to change this year. That could be your
 
 It opens in Claude, and a free account is all you need. Want a content calendar or a savings tracker as well? Ask Claude to add one. It's yours, so change whatever you like.
 
-[Set it up](#set-it-up) &nbsp;|&nbsp; [Change it](#change-it-by-asking) &nbsp;|&nbsp; [What's inside](#whats-inside) &nbsp;|&nbsp; [How to use it](#how-to-use-it) &nbsp;|&nbsp; [Questions](#questions) &nbsp;|&nbsp; [Help](#need-a-hand)
+[Set it up](#set-it-up) &nbsp;|&nbsp; [Turn it into an app](#turn-it-into-an-app) &nbsp;|&nbsp; [Change it](#change-it-by-asking) &nbsp;|&nbsp; [What's inside](#whats-inside) &nbsp;|&nbsp; [How to use it](#how-to-use-it) &nbsp;|&nbsp; [Questions](#questions) &nbsp;|&nbsp; [Help](#need-a-hand)
 
 <p align="center">
   <img src="images/demo.gif" alt="Ticking off a job, playing a goal through the year, dragging a job to another day and changing the colour" width="100%">
@@ -40,24 +40,19 @@ Read SETUP.md first and follow its steps.
 5. Wait for your dashboard to open. It has an example in it, so you can see how it looks when it's full.
 6. Click **Create my dashboard** and answer the questions. You can skip any of them.
 
-**To open it again:** go back to the same chat, or click **Your library** on the left and pick **My 2027 dashboard**.
-
-**Where it saves:** your Claude account. The line at the bottom of the dashboard tells you.
-
-You don't need Claude Code or any coding tools.
+It saves in your Claude account. To open it again, go back to the same chat, or click **Your library** on the left and pick **My 2027 dashboard**.
 
 <p align="center"><img src="images/set-up.png" alt="Setting your goals, one question at a time" width="85%"></p>
 
-### No Claude?
+## Turn it into an app
 
-Open it in your browser instead. You need a computer for this too.
+**On your computer,** it can have its own icon and window:
 
-1. [Download everything](https://github.com/fredz-ai/2027-dashboard/archive/refs/heads/main.zip).
-2. Double-click the download to unzip it. On Windows, right-click it and choose **Extract All**.
-3. Double-click `index.html`. It opens in your browser.
-4. Click **Create my dashboard**.
+1. Open your dashboard in the [Claude desktop app](https://claude.com/download) for Mac or Windows.
+2. Click the menu next to its name, at the top.
+3. Choose **Install as app**, then **Install**. Can't see it? Look under **Details**, or update the Claude app.
 
-**Where it saves:** that browser, so always open the same file in the same one.
+**On your phone,** open the Claude app, go to **Artifacts** and tap **My 2027 dashboard**.
 
 ## Change it by asking
 
@@ -150,12 +145,18 @@ Your calendar does the reminding. Send each reminder to your calendar once and i
 No. It works out your targets from the day you start.
 </details>
 
-<details><summary><b>Can I use ChatGPT or Gemini?</b></summary><br>
-Not yet. It's made for Claude, and I'm working on others. You can still <a href="#no-claude">open it in your browser</a> without any AI.
+<details><summary><b>Can I use it without Claude?</b></summary><br>
+Yes, in your browser on a computer. You can't change it by asking, but everything else works. It saves in that browser, so always open the same file in the same one.
+<ol>
+<li><a href="https://github.com/fredz-ai/2027-dashboard/archive/refs/heads/main.zip">Download everything</a>.</li>
+<li>Double-click the download to unzip it. On Windows, right-click it and choose <b>Extract All</b>.</li>
+<li>Double-click <code>index.html</code>, then click <b>Create my dashboard</b>.</li>
+</ol>
+It's made for Claude, and I'm working on ChatGPT, Gemini and others.
 </details>
 
 <details><summary><b>Does it work on my phone?</b></summary><br>
-It's made for a computer. Phones are next on my list.
+Yes, in the Claude app on iPhone. Set it up on a computer first, then <a href="#turn-it-into-an-app">open it on your phone</a>.
 </details>
 
 <details><summary><b>Claude couldn't open the link. What now?</b></summary><br>
@@ -171,10 +172,6 @@ Still stuck? Email [support@fredz.ai](mailto:support@fredz.ai) with what you pre
 ## Using and sharing it
 
 Use it for yourself or your business, and change it however you like. Please don't sell it or pass it off as your own. If a friend would like it, send them this page. The full terms are in [LICENSE](LICENSE).
-
-## Ready to start?
-
-[**Copy the message and set it up**](#set-it-up). It takes about three minutes.
 
 ---
 
