@@ -2,7 +2,7 @@
   <a href="#set-it-up"><img src="images/banner.png" alt="2027 dashboard. One page that tells you what to do next." width="100%"></a>
 </p>
 
-# 2027 dashboard
+# <img src="images/logo.png" alt="" width="40" align="top"> 2027 dashboard
 
 **One page that tells you what to do next.** Your goals, your week, your habits and your reminders, set up for you by the AI you already use.
 
