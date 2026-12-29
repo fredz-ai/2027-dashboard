@@ -19,7 +19,7 @@ Put their answers in the block with the id `starter`, and set `ready` to `true`.
    ```json
    {"ready":true,"name":"Sam","look":"forest","dark":false,
     "goals":[{"area":"My business","title":"50 customers","target":50,"unit":"customers","step":1},
-             {"area":"Money","title":"£2,000 sales every month","target":2000,"unit":"sales","step":100,"every":"month"}],
+             {"area":"Money","title":"$2,000 sales every month","target":2000,"unit":"sales","step":100,"every":"month"}],
     "habits":["Contact one new lead"],
     "jobs":["Message five past customers"]}
    ```
