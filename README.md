@@ -93,8 +93,8 @@ A challenge is one big push with a finish line. Habits are the small things you 
 <td width="50%"><img src="images/habits.png" alt="Habits for the week"></td>
 </tr></table>
 
-### Sort next week in five minutes
-Answer four quick questions in the Friday review and next week is set up for you. Add as many reminders as you like and send them to Google, Apple or Outlook Calendar.
+### Start Monday knowing what to do
+Answer four quick questions on Friday, and Monday's first job is ready for you. Add as many reminders as you like and send them to Google, Apple or Outlook Calendar.
 
 <table><tr>
 <td width="50%"><img src="images/review.png" alt="The Friday review"></td>
