@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="#set-it-up"><img src="images/banner.png" alt="2027 dashboard. Make 2027 the year you finally do it. Free from Fredz.AI." width="100%"></a>
+  <a href="#set-it-up"><img src="images/banner.png" alt="2027 dashboard. Don't let 2027 go the same way as 2026. Free from Fredz.AI." width="100%"></a>
 </p>
 
-# <img src="images/logo.png" alt="" width="40" align="top"> Make 2027 the year you finally do it
+# <img src="images/logo.png" alt="" width="40" align="top"> Don't let 2027 go the same way as 2026
 
 You've set goals before. By February they were in a notes app you'd stopped opening.
 
@@ -67,12 +67,12 @@ You can change your name, colours, money sign, goals and habits yourself in **Se
 
 ## What's inside
 
-### Know what to do when you sit down
+### Big goals, one job at a time
 The big card on your dashboard shows one job. Do it, press **Done**, and the next one slides in. Drag the other cards into any order you like.
 
 <img src="images/dashboard.png" alt="The dashboard, with the next job at the top and goals underneath" width="100%">
 
-### See if you're ahead or behind
+### See if you're on track
 Have up to three goals. Each one can be a total for the year, or something to hit every month or every week. You can always see if you're ahead or behind.
 
 <img src="images/goals.png" alt="Goals, with a chart showing progress through the year" width="100%">
@@ -85,7 +85,7 @@ Drag jobs between days in the planner. Anything you don't finish moves to the ne
 <td width="50%"><img src="images/month.png" alt="The month view"></td>
 </tr></table>
 
-### Get one thing going in 31 days
+### Do one thing every day for 31 days
 A challenge is one big push with a finish line. Habits are the small things you keep going. When a challenge ends, you can keep it as a habit.
 
 <table><tr>
