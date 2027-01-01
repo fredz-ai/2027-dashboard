@@ -6,12 +6,14 @@ These steps are for the AI, not the person using it. The finished dashboard is `
 1. Use `index.html` as it is. Don't rebuild it, redesign it or leave parts out.
    - It's about 220 KB. Copy and edit it with code where you can, instead of retyping it.
 2. Open it straight away, using the Claude section below. **Don't ask any set-up questions, and leave the block with the id `starter` alone.** The dashboard has its own set-up screens, and people answer the questions there.
-3. Then tell them, in a few short lines:
-   - Press **Create my dashboard**, at the top. It takes about two minutes, and they can skip any question.
-   - Where it saves, and how to find it again.
-   - For reminders, open **Reminders** in the menu and send each one to their own calendar, which does the reminding.
-   - On a Mac or Windows computer, they can turn it into an app with its own icon: open it in the Claude desktop app, click the menu next to its name and choose **Install as app**.
-   - They can ask you to change anything. Give three examples, and say they're only examples.
+3. Then tell them these two things, in two short lines. Don't add anything else unless the Claude section below tells you to:
+   - Click **Create my dashboard**, at the top, and answer the questions. They can skip any they like.
+   - To open it again, go back to this chat, or click **Your library** on the left and pick **My 2027 dashboard**.
+
+### Only if they ask
+- **Reminders:** open **Reminders** in the menu and send each one to their own calendar, which does the reminding.
+- **Turning it into an app:** on a Mac or Windows computer, open it in the Claude desktop app, click the menu next to its name and choose **Install as app**.
+- **Changing it:** they can ask you to change anything.
 
 ### Only if they ask you to fill it in for them
 Put their answers in the block with the id `starter`, and set `ready` to `true`. Don't change anything else. It should look like this:

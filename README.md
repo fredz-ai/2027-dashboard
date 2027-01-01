@@ -28,6 +28,8 @@ You need a [Claude](https://claude.ai) account and a computer. It takes about th
 
 <p align="center"><img src="images/three-steps.png" alt="1. Copy the message. 2. Paste it into a new chat in Claude. 3. Click Create my dashboard." width="100%"></p>
 
+**On your phone?** Open this page on your computer first.
+
 1. Copy this message. The copy button is in its top right corner.
 
 ```
@@ -38,9 +40,13 @@ Read SETUP.md first and follow its steps.
 
 2. Go to [claude.ai](https://claude.ai) and sign in.
 3. Click **New**, top left.
-4. Paste the message in and send it.
-5. Wait for your dashboard to open. It has an example in it, so you can see how it looks when it's full.
-6. Click **Create my dashboard** and answer the questions. You can skip any of them.
+4. Paste the message.
+5. Send it.
+6. Wait for your dashboard to open. You'll see someone called Alex's goals first. They're just an example.
+7. Click **Create my dashboard**.
+8. Answer the questions. You can skip any you like.
+
+**You're done when** Alex's goals have gone and you're looking at your own dashboard.
 
 It saves in your Claude account. To open it again, go back to the same chat, or click **Your library** on the left and pick **My 2027 dashboard**.
 
