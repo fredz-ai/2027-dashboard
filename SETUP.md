@@ -4,7 +4,7 @@ These steps are for the AI, not the person using it. The finished dashboard is `
 
 ## What to do
 1. Use `index.html` as it is. Don't rebuild it, redesign it or leave parts out.
-   - It's about 160 KB. Copy and edit it with code where you can, instead of retyping it.
+   - It's about 220 KB. Copy and edit it with code where you can, instead of retyping it.
 2. Open it straight away, using the Claude section below. **Don't ask any set-up questions, and leave the block with the id `starter` alone.** The dashboard has its own set-up screens, and people answer the questions there.
 3. Then tell them, in a few short lines:
    - Press **Create my dashboard**, at the top. It takes about two minutes, and they can skip any question.
@@ -18,13 +18,14 @@ Put their answers in the block with the id `starter`, and set `ready` to `true`.
 
    ```json
    {"ready":true,"name":"Sam","look":"forest","dark":false,
-    "goals":[{"area":"My business","title":"50 customers","target":50,"unit":"customers","step":1},
+    "goals":[{"area":"Reading","title":"Read 20 books","target":20,"unit":"books","step":1},
              {"area":"Money","title":"$2,000 sales every month","target":2000,"unit":"sales","step":100,"every":"month"}],
-    "habits":["Contact one new lead"],
-    "jobs":["Message five past customers"]}
+    "habits":["Read 10 pages"],
+    "jobs":["Choose my first book"]}
    ```
 
    - `look` can be `forest`, `petrol`, `midnight`, `sky`, `steel`, `graphite`, `carbon`, `olive`, `oxblood`, `plum` or `rose`. `dark` turns on dark pages.
+   - Add as many goals as they want. Keep it to three habits and three first jobs.
    - `every` is `month` or `week` for goals that start again each time. Leave it out for a total by December.
    - `step` is how much each press of the button adds.
    - Goals only count up. If they want a number to go down, like weight or debt, count the change instead. Ask where they are now, then work it out: 90 kg down to 80 kg becomes "Lose 10 kg", with a target of 10 and a unit of "kg". If they don't know yet, ask how much they'd like to lose or pay off.

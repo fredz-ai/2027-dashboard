@@ -6,16 +6,16 @@
 
 You've set goals before. By February they were in a notes app you'd stopped opening.
 
-**This is a free dashboard built around the three things you want most from 2027.** Open it and you'll see your next job, and whether you're ahead or behind.
+**This is a free dashboard built around the things you want most from 2027.** Open it and you'll see your next job, and whether you're ahead or behind.
 
-It's for anyone with something they want to change this year. That could be your business, your health, your money, your family or a mix of them.
+It's for anyone with something they want to change this year. That could be getting fit, saving for a trip, reading more, learning a language, your business or a mix of them.
 
 It opens in Claude, and a free account is all you need. Want a content calendar or a savings tracker as well? Ask Claude to add one. It's yours, so change whatever you like.
 
 [Set it up](#set-it-up) &nbsp;|&nbsp; [Turn it into an app](#turn-it-into-an-app) &nbsp;|&nbsp; [Change it](#change-it-by-asking) &nbsp;|&nbsp; [What's inside](#whats-inside) &nbsp;|&nbsp; [How to use it](#how-to-use-it) &nbsp;|&nbsp; [Questions](#questions) &nbsp;|&nbsp; [Help](#need-a-hand)
 
 <p align="center">
-  <img src="images/demo.gif" alt="Ticking off a job, playing a goal through the year, dragging a job to another day and changing the colour" width="100%">
+  <img src="images/demo.gif" alt="Ticking off a job, playing the goals through the year, finishing a workout, dragging a job to another day and changing the colour" width="100%">
 </p>
 
 ## Set it up
@@ -58,7 +58,7 @@ It saves in your Claude account. To open it again, go back to the same chat, or 
 
 Go back to the chat where you set it up and say what you want. These are only examples:
 
-- "Add a page where I can track my client calls."
+- "Add a page where I can track what I spend."
 - "Make the text bigger."
 - "Change my second goal to 500 miles, and keep my progress."
 - "Look at my last four reviews. What keeps getting in the way?"
@@ -73,7 +73,7 @@ The big card on your dashboard shows one job. Do it, press **Done**, and the nex
 <img src="images/dashboard.png" alt="The dashboard, with the next job at the top and goals underneath" width="100%">
 
 ### See if you're on track
-Have up to three goals. Each one can be a total for the year, or something to hit every month or every week. You can always see if you're ahead or behind.
+Have as many goals as you like. Each one can be a total for the year, or something to hit every month or every week. You can always see if you're ahead or behind.
 
 <img src="images/goals.png" alt="Goals, with a chart showing progress through the year" width="100%">
 
@@ -93,6 +93,11 @@ A challenge is one big push with a finish line. Habits are the small things you 
 <td width="50%"><img src="images/habits.png" alt="Habits for the week"></td>
 </tr></table>
 
+### Plan your workouts and see yourself getting stronger
+Plan your week, tick off each exercise and keep track of the weight you lift. Finish a workout and it adds 1 to your fitness goal. Your sleep, water and steps go here too.
+
+<img src="images/health.png" alt="The Health page, with today's workout, the week, sleep, water and steps" width="100%">
+
 ### Start Monday knowing what to do
 Answer four quick questions on Friday, and Monday's first job is ready for you. Add as many reminders as you like and send them to Google, Apple or Outlook Calendar.
 
@@ -100,6 +105,11 @@ Answer four quick questions on Friday, and Monday's first job is ready for you. 
 <td width="50%"><img src="images/review.png" alt="The Friday review"></td>
 <td width="50%"><img src="images/reminders.png" alt="Reminders"></td>
 </tr></table>
+
+### Close the month and start the next one
+On the last day of the month, your dashboard shows you what you got done. Keep the jobs you still want, let go of the rest and see what each goal needs next month.
+
+<img src="images/reset.png" alt="The monthly reset, looking back at May" width="100%">
 
 ### Make it look like yours
 Pick from eleven colours, each in light and dark.
@@ -113,9 +123,11 @@ Pick from eleven colours, each in light and dark.
 | When | What to do | How long |
 |---|---|---|
 | **Every day** | Do the job at the top and press **Done**. Tick your habits. | 2 minutes |
-| **When something happens** | Won a customer? Been to the gym? Press **+** on that goal. | A few seconds |
+| **When something happens** | Finished a book? Saved some money? Press **+** on that goal. | A few seconds |
 | **Monday** | Open the planner and give each day one to three jobs. | 10 minutes |
+| **When you train** | Open **Health**, tick off each exercise and press **Finish workout**. | A few seconds |
 | **Friday** | Do the Friday review. | 5 minutes |
+| **Last day of the month** | Do the monthly reset. | 10 minutes |
 
 There's a full guide inside. Press **How to use it** in the menu, and each topic shows you with a short moving demo.
 
