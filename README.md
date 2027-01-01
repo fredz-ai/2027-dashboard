@@ -1,12 +1,14 @@
 <p align="center">
-  <a href="#set-it-up"><img src="images/banner.png" alt="2027 dashboard. Don't let 2027 go the same way as 2026. Free from Fredz.AI." width="100%"></a>
+  <a href="#set-it-up"><img src="images/banner.png" alt="2027 dashboard. Make 2027 your year. Everything you want this year in one dashboard, so you always know what to do next. Free from Fredz.AI." width="100%"></a>
 </p>
 
-# <img src="images/logo.png" alt="" width="40" align="top"> Don't let 2027 go the same way as 2026
+# <img src="images/logo.png" alt="" width="40" align="top"> Make 2027 your year
+
+Everything you want this year in one dashboard, so you always know what to do next.
 
 You've set goals before. By February they were in a notes app you'd stopped opening.
 
-**This is a free dashboard built around the things you want most from 2027.** Open it and you'll see your next job, and whether you're ahead or behind.
+**This dashboard is free.** Open it and you'll see your next job, and whether you're ahead or behind.
 
 It's for anyone with something they want to change this year. That could be getting fit, saving for a trip, reading more, learning a language, your business or a mix of them.
 
